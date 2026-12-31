@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Math Bot",
+  "version": "2.0.0",
+  "description": "Math-only AI tutor. Conversations are monitored and the ALEKS page is checked.",
+  "minimum_chrome_version": "105",
+  "permissions": ["identity", "identity.email", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "action": { "default_title": "Math Bot", "default_popup": "popup.html" }
+}
